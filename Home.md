@@ -1,4 +1,3 @@
-# Chào mừng đến với Wiki battu-tietkhi
 
 **battu-tietkhi** là một thư viện Python chuyên biệt, gọn nhẹ dùng để tính toán **Can Chi** dựa trên phương pháp **Bát Tự Tiết Khí** trong phong thủy và âm lịch truyền thống Việt - Trung.
 
